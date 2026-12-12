@@ -117,6 +117,14 @@ candidate for extraction.
 For a pull request, check the commits against [commits](./../coding/git/commits.md). Flag only clear problems: one
 commit that mixes a refactor with a behaviour change, or noise commits ("wip", "fix lint") that should be squashed.
 
+### APIs
+
+For a new or changed endpoint, query parameter or DTO, read [REST API model](./../coding/design/rest-api-model.md)
+and the repo's own API doc in full. Check each new type, field and parameter against them, and look for a precedent of
+the same kind in the repo.
+
+The issue's implementation details do not override these rules. A conflict is an in-scope finding.
+
 ### User Interfaces
 
 For changes that render a user interface, review against [user interfaces](./../coding/style/user-interfaces.md). In
