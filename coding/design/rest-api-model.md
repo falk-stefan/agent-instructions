@@ -190,6 +190,9 @@ Query parameters on a list narrow, sort and page it. They never change the shape
 
 Each endpoint returns one fixed type. Data only the owner may see gets its own endpoint.
 
+- No derived or unread fields. A field that is a sum or copy of other fields, or that no client reads, goes.
+- A new type needs a technical reason. Two types that carry essentially the same data are one type.
+
 ```http
 GET /v1/articles/{id}          → Article
 GET /v1/articles/{id}/stats    → owner or admin, else 403
